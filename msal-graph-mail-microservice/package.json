@@ -1,0 +1,21 @@
+{
+  "name": "msal-graph-mail-microservice",
+  "version": "1.0.0",
+  "description": "Node microservice demonstrating MSAL auth code (delegated) and client credentials (application) flows for Microsoft Graph mail automation. Includes PKCE demo and Postman collection.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^3.11.0",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "node-fetch": "^2.6.7",
+    "dotenv": "^16.0.3",
+    "body-parser": "^1.20.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

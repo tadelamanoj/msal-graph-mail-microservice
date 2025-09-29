@@ -1,0 +1,62 @@
+{
+  "info": {
+    "name": "MSAL Graph Mail Microservice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get App Token (client credentials)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/token/cc"
+      },
+      "response": []
+    },
+    {
+      "name": "Messages - Unread (app)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{app_access_token}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{base_url}}/messages/unread/app?user={{target_user}}"
+      },
+      "response": []
+    },
+    {
+      "name": "OTPs - Unread (app)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{app_access_token}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{base_url}}/messages/otp/app?user={{target_user}}"
+      },
+      "response": []
+    },
+    {
+      "name": "Messages - Unread (delegated)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{delegated_access_token}}",
+            "type": "text"
+          }
+        ],
+        "url": "{{base_url}}/messages/unread"
+      },
+      "response": []
+    }
+  ]
+}
